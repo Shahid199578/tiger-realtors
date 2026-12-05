@@ -72,7 +72,7 @@ export default function WhyChooseUs() {
             {/* Action CTAs */}
             <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
               <a
-                href="https://wa.me/+918743910094?text=Hi%20Tiger%20Realtors!%20I%20want%20to%20know%20more%20about%20your%20services%20and%20properties."
+                href="https://api.whatsapp.com/send?phone=918743910094&text=Hi%20Tiger%20Realtors!%20I%20want%20to%20know%20more%20about%20your%20services%20and%20properties."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-blue-600 to-indigo-700 hover:from-blue-700 hover:to-indigo-800 text-white font-bold px-6 sm:px-7 py-3 sm:py-3.5 rounded-full text-xs sm:text-sm shadow-md shadow-blue-600/30 transition-all hover:scale-105"

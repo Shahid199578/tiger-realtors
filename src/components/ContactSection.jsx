@@ -42,7 +42,7 @@ export default function ContactSection() {
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({ event: 'lead_form_submit', service_type: formData.service });
 
-    window.open(`https://wa.me/+918743910094?text=${encodeURIComponent(text)}`, '_blank');
+    window.open(`https://api.whatsapp.com/send?phone=918743910094&text=${encodeURIComponent(text)}`, '_blank');
 
     setSubmitted(true);
     setTimeout(() => {
@@ -109,7 +109,7 @@ export default function ContactSection() {
                     +91 87439 10094
                   </a>
                   <a
-                    href="https://wa.me/+918743910094"
+                    href="https://api.whatsapp.com/send?phone=918743910094"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-[11px] text-emerald-400 hover:underline block"
@@ -158,7 +158,7 @@ export default function ContactSection() {
                   Galaxy Plaza Office
                 </span>
                 <a
-                  href="https://maps.google.com/?q=Tiger+Realtors+Galaxy+Plaza+Gaur+City"
+                  href="https://www.google.com/maps/search/?api=1&query=Tiger+Realtors+Galaxy+Plaza+Gaur+City"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-amber-400 hover:text-amber-300 font-semibold inline-flex items-center gap-1 text-[11px] transition-colors"

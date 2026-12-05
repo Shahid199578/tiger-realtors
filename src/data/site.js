@@ -18,7 +18,7 @@ export const SITE = {
 };
 
 export const whatsappLink = (message) =>
-  `https://wa.me/918743910094?text=${encodeURIComponent(message)}`;
+  `https://api.whatsapp.com/send?phone=918743910094&text=${encodeURIComponent(message)}`;
 
 export const absoluteUrl = (path) => `${SITE.url}${path}`;
 

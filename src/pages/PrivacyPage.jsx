@@ -89,7 +89,7 @@ export default function PrivacyPage({ crumbs }) {
                 You can opt out of personalised advertising by visiting{' '}
                 <Ext href="https://adssettings.google.com">Google Ads Settings</Ext>. You can also opt out of some
                 third-party vendors&rsquo; use of cookies for personalised advertising at{' '}
-                <Ext href="https://www.aboutads.info/choices/">www.aboutads.info</Ext>.
+                <Ext href="https://optout.aboutads.info/">www.aboutads.info</Ext>.
               </li>
               <li>
                 To learn how Google uses information from sites that use its services, see{' '}

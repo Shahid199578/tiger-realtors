@@ -5,7 +5,7 @@ export default function FloatingWhatsApp() {
   return (
     <div className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50">
       <a
-        href="https://wa.me/+918743910094?text=Hello%20Tiger%20Realtors!%20I'm%20interested%20in%20your%20property%20services%20in%20Gaur%20City."
+        href="https://api.whatsapp.com/send?phone=918743910094&text=Hello%20Tiger%20Realtors!%20I'm%20interested%20in%20your%20property%20services%20in%20Gaur%20City."
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat on WhatsApp"

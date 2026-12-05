@@ -18,9 +18,9 @@ const guidesCrumb = { name: 'Guides', path: '/guides/' };
 export const routes = [
   {
     path: '/',
-    title: 'Tiger Realtors Gaur City | Sales, Rentals, Commercial & Turnkey Interior',
+    title: 'Tiger Realtors Gaur City | Property Sales, Rentals & Interiors',
     description:
-      'Tiger Realtors - Trusted property advisors in Gaur City 1, Gaur City 2 and Greater Noida West. Verified residential sales, rentals, commercial investments and turnkey interior support. Galaxy Plaza, Sector 4.',
+      'Property advisors in Gaur City and Greater Noida West for residential sales, rentals, commercial property and turnkey interiors. Galaxy Plaza, Sector 4.',
     priority: '1.0',
     schema: [faqSchema(homeFaqs)],
     render: () => <HomePage />,

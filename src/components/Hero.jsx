@@ -90,7 +90,7 @@ export default function Hero() {
         {/* Action CTAs */}
         <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 max-w-md sm:max-w-none mx-auto">
           <a
-            href="https://wa.me/+918743910094?text=Hi%20Tiger%20Realtors!%20I%20want%20to%20consult%20regarding%20property%20services%20in%20Gaur%20City."
+            href="https://api.whatsapp.com/send?phone=918743910094&text=Hi%20Tiger%20Realtors!%20I%20want%20to%20consult%20regarding%20property%20services%20in%20Gaur%20City."
             target="_blank"
             rel="noopener noreferrer"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-6 sm:px-8 py-3.5 sm:py-4 rounded-full text-sm sm:text-base shadow-xl shadow-emerald-950/50 hover:scale-105 transition-all cursor-pointer"

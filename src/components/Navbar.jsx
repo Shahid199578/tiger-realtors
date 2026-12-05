@@ -86,7 +86,7 @@ export default function Navbar() {
 
             {/* WhatsApp CTA Button */}
             <a
-              href="https://wa.me/+918743910094?text=Hi%20Tiger%20Realtors!%20I%20am%20interested%20in%20your%20property%20services%20in%20Gaur%20City."
+              href="https://api.whatsapp.com/send?phone=918743910094&text=Hi%20Tiger%20Realtors!%20I%20am%20interested%20in%20your%20property%20services%20in%20Gaur%20City."
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 bg-gradient-to-r from-emerald-600 to-emerald-500 hover:from-emerald-500 hover:to-emerald-400 text-white px-4 py-2 rounded-full text-xs font-bold tracking-wide shadow-md shadow-emerald-950/20 hover:shadow-emerald-500/30 hover:scale-105 active:scale-95 transition-all duration-200 whitespace-nowrap"
@@ -158,7 +158,7 @@ export default function Navbar() {
               </a>
 
               <a
-                href="https://wa.me/+918743910094?text=Hi%20Tiger%20Realtors!%20I%20am%20interested%20in%20your%20property%20services%20in%20Gaur%20City."
+                href="https://api.whatsapp.com/send?phone=918743910094&text=Hi%20Tiger%20Realtors!%20I%20am%20interested%20in%20your%20property%20services%20in%20Gaur%20City."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white py-3 rounded-xl font-semibold text-sm shadow-md transition-colors"

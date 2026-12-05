@@ -76,7 +76,7 @@ export default function ServicesSection() {
                     <ArrowRight className="w-3.5 h-3.5" />
                   </a>
                   <a
-                    href={`https://wa.me/+918743910094?text=${encodeURIComponent(service.whatsappMsg)}`}
+                    href={`https://api.whatsapp.com/send?phone=918743910094&text=${encodeURIComponent(service.whatsappMsg)}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full flex items-center justify-center gap-2 bg-white hover:bg-slate-900 text-slate-800 hover:text-white border border-slate-200 hover:border-slate-900 py-2.5 sm:py-3 rounded-xl sm:rounded-2xl text-xs font-bold shadow-sm transition-all group-hover:shadow-md cursor-pointer"

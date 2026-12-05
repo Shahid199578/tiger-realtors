@@ -24,7 +24,7 @@ export default function Footer() {
             <div className="pt-1 sm:pt-2 flex flex-wrap items-center gap-2.5 sm:gap-3">
               {/* WhatsApp */}
               <a
-                href="https://wa.me/+918743910094"
+                href="https://api.whatsapp.com/send?phone=918743910094"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 rounded-full bg-slate-800 hover:bg-emerald-600 text-slate-300 hover:text-white flex items-center justify-center transition-colors shrink-0"
