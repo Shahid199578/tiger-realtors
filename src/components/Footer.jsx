@@ -2,7 +2,7 @@ import React from 'react';
 import { Phone, Mail, MessageCircle } from 'lucide-react';
 import Logo from './Logo';
 import { servicesData, servicePath } from '../data/services';
-import { guidesData, guidePath } from '../data/guides';
+import { latestGuides, guidePath } from '../data/guides';
 
 export default function Footer() {
   return (
@@ -97,7 +97,8 @@ export default function Footer() {
                 <li><a href="/" className="hover:text-amber-400 transition-colors">Home</a></li>
                 <li><a href="/#about" className="hover:text-amber-400 transition-colors">About Us</a></li>
                 <li><a href="/guides/" className="hover:text-amber-400 transition-colors">Property Guides</a></li>
-                {guidesData.map((guide) => (
+                {/* Newest 3 guides; "Property Guides" above links to the full list */}
+                {latestGuides(3).map((guide) => (
                   <li key={guide.slug}><a href={guidePath(guide)} className="hover:text-amber-400 transition-colors">{guide.title.split(':')[0]}</a></li>
                 ))}
                 <li><a href="/#contact" className="hover:text-amber-400 transition-colors">Contact</a></li>

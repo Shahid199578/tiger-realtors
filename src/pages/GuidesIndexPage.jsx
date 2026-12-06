@@ -2,6 +2,7 @@ import React from 'react';
 import PageHeader from '../components/PageHeader';
 import GuideCards from '../components/GuideCards';
 import ContactSection from '../components/ContactSection';
+import { latestGuides } from '../data/guides';
 
 export default function GuidesIndexPage({ crumbs }) {
   return (
@@ -14,7 +15,8 @@ export default function GuidesIndexPage({ crumbs }) {
       />
       <section className="py-12 sm:py-16 bg-slate-50/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <GuideCards />
+          {/* All guides, newest first */}
+          <GuideCards guides={latestGuides()} />
         </div>
       </section>
       <ContactSection />

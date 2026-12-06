@@ -7,6 +7,7 @@ import GuideCards from '../components/GuideCards';
 import FAQSection from '../components/FAQSection';
 import ContactSection from '../components/ContactSection';
 import { homeFaqs } from '../data/faqs';
+import { latestGuides } from '../data/guides';
 
 export default function HomePage() {
   return (
@@ -26,7 +27,13 @@ export default function HomePage() {
               Practical advice on buying, renting and furnishing flats in Gaur City and Greater Noida West.
             </p>
           </div>
-          <GuideCards />
+          {/* Newest 3 only; the full list is on /guides/ */}
+          <GuideCards guides={latestGuides(3)} />
+          <div className="mt-8 text-center">
+            <a href="/guides/" className="inline-flex items-center text-sm font-bold text-blue-600 hover:text-blue-800">
+              See all property guides →
+            </a>
+          </div>
         </div>
       </section>
 

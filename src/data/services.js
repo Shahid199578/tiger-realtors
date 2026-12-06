@@ -40,7 +40,7 @@ export const servicesData = [
       { q: "Can you help me get a home loan for a resale flat?", a: "Yes. We guide you through the home loan process and coordinate the documents the bank needs for its legal and technical verification." },
       { q: "How do I find out what my flat is worth?", a: "Share the society, tower, size, floor and condition of your flat with us on WhatsApp. We will give you a realistic price range based on recent deals for comparable flats nearby." }
     ],
-    guideSlugs: ["resale-flat-buying-checklist-gaur-city"],
+    guideSlugs: ["resale-flat-buying-checklist-gaur-city", "check-project-on-up-rera-before-buying", "new-flat-possession-checklist"],
     actionText: "Inquire for Purchase",
     whatsappMsg: "Hi Tiger Realtors, I'm interested in buying or selling a property in Gaur City or nearby areas. Please guide me."
   },
@@ -167,7 +167,7 @@ export const servicesData = [
       { q: "Can you fix dampness and seepage?", a: "Yes. We handle waterproofing and dampness repair and then repaint the affected areas." },
       { q: "Do you prepare flats before a new tenant moves in?", a: "Yes. Move-in readiness, including deep cleaning, repairs and touch-up painting, is one of our most requested services." }
     ],
-    guideSlugs: ["renting-a-flat-in-greater-noida-west"],
+    guideSlugs: ["renting-a-flat-in-greater-noida-west", "seepage-damp-walls-flat-causes-fixes", "society-maintenance-charges-explained"],
     actionText: "Schedule Maintenance",
     whatsappMsg: "Hi Tiger Realtors, I need maintenance/repair service for my property in Gaur City."
   },
