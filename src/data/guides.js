@@ -480,7 +480,7 @@ export const guidesData = [
     slug: "society-maintenance-charges-explained",
     title: "Society Maintenance Charges in Greater Noida West: What You Pay For",
     metaTitle: "Society Maintenance Charges Explained | Greater Noida West",
-    metaDescription: "What society maintenance charges in Greater Noida West cover, the difference between builder maintenance and an AOA, how to read the bill, and what to ask first.",
+    metaDescription: "What society maintenance charges in Greater Noida West cover, builder maintenance vs an AOA, how to read the bill and what to ask before you buy.",
     excerpt: "What your monthly maintenance covers, who sets it, how to read the bill, and the questions to ask before you buy or rent a flat.",
     published: "2026-12-06",
     updated: "2026-12-06",
